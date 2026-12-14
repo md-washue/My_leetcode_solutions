@@ -1,0 +1,11 @@
+class Solution:
+    def reverseWords(self, s: str) -> str:
+        s=s.strip()
+        s=s.split()
+        s=s[::-1]
+        s=" ".join(s)
+        return s
+    
+
+s = "the sky is blue"
+print(Solution().reverseWords(s))
